@@ -1,7 +1,5 @@
 # ReleaseNotes
 
----
-
 **Changes in ThermoRawFileParserGUI 1.1 (June 14. 2019):**
 
   * Updated ThermoRawFileParser to v1.1.7.
