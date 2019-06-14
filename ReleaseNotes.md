@@ -1,5 +1,11 @@
 # ReleaseNotes
 
+**Changes in ThermoRawFileParserGUI 1.1.1 (June 14. 2019):**
+
+  * FEATURE IMPROVEMENT: Minor GUI cleanups.
+
+---
+
 **Changes in ThermoRawFileParserGUI 1.1 (June 14. 2019):**
 
   * NEW FEATURE: Adding peak picking option.
