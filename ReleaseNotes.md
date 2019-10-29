@@ -2,7 +2,7 @@
 
 **Changes in ThermoRawFileParserGUI 1.2.1 (October 29. 2019):**
 
-  * FEATURE IMPROVEMENT: Fixed mono path problem with Mac OSX El Capitan (10.11) and later.
+  * FEATURE IMPROVEMENT: Fixed mono path issue with Mac OSX El Capitan (10.11) and later.
 
 ---
 
