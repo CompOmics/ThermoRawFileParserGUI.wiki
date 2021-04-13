@@ -1,6 +1,6 @@
 # ReleaseNotes
 
-**Changes in ThermoRawFileParserGUI 1.6.1 (March 13. 2020):**
+**Changes in ThermoRawFileParserGUI 1.6.1 (April 13. 2020):**
 
  * FEATURE IMPROVEMENT: Updated ThermoRawFileParser to version 1.3.3.
 
